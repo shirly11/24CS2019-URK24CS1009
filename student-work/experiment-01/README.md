@@ -27,3 +27,10 @@ To understand and implement Git version control operations by creating a GitHub 
 
 ## Result
 Successfully performed basic Git version control operations, including commit, push, branch creation, pull request, and merge.
+
+## Feature Update
+
+- Created a separate feature-update branch.
+- Modified the README.md file.
+- Practised Git branching and version control.
+- Prepared the changes for pull request and merging.
